@@ -1,0 +1,8 @@
+.conda
+tmp/
+main.py
+temp_layer
+temp.*
+
+.idea/
+__pycache__/
